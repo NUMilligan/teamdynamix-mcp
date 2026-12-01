@@ -29,3 +29,4 @@ Add to `claude_desktop_config.json`:
 - TDX rate-limits the API (roughly 60 calls/minute per endpoint). Team and keyword
   searches make one call per 50 members or per keyword.
 - Ticket results include requestor names and descriptions, which go to Claude.
+- Do not use this code in production due to exposed credentials in .env
